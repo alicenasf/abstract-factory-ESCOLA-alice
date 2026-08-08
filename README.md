@@ -466,7 +466,7 @@ Aluno(s):
 
 ## Link para entrega
 
-Na data da entrega, deverá ser informado o **link do repositório GitHub** onde o projeto está disponível.
+Na data da entrega, deverá ser **até dia 18/08/2026**.
 
 Exemplo:
 
