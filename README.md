@@ -31,3 +31,5 @@ Cada família possui:
 Foi adicionada uma nova família de objetos para representar a Escola Técnica:
 
 A opção **3 - Escola técnica** também foi adicionada ao menu da aplicação.
+
+>>> As respostas das perguntas estão dentro de - target -> notes.md
